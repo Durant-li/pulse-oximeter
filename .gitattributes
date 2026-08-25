@@ -1,0 +1,5 @@
+* text=auto
+*.md text eol=lf
+*.c text eol=lf
+*.v text eol=lf
+*.diy text eol=lf linguist-language=XML

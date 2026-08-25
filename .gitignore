@@ -1,0 +1,34 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*~
+
+# STM32/C/C++ build outputs
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Quartus generated outputs
+db/
+incremental_db/
+output_files/
+*.qws
+*.rpt
+*.sof
+*.pof
+
+# Simulation outputs
+work/
+transcript
+*.wlf
+*.vcd
